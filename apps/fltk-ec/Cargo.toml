@@ -1,0 +1,8 @@
+[package]
+name = "fltk-ec"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+xelevate = { path = "../../libs/xelevate" }
+xelevate-fltk = { path = "../../libs/xelevate-fltk" }
+elevated-command = "1.1"

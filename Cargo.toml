@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "libs/xelevate",
+    "libs/xelevate-fltk",
+    "apps/fltk-bin",
+    "apps/fltk-ec",
+    "apps/fltk-privesc"
+]
+resolver = "2"

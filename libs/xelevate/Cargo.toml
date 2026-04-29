@@ -1,0 +1,16 @@
+[package]
+name = "xelevate"
+version = "0.1.0"
+edition = "2021"
+authors = ["lazebird <lazebird@163.com>"]
+description = "A cross-platform library for privilege elevation with GUI support on Windows and Linux."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/lazebird/xelevate"
+homepage = "https://github.com/lazebird/xelevate"
+readme = "README.md"
+keywords = ["elevation", "privilege", "sudo", "runas", "gui"]
+categories = ["os::windows-apis", "os::unix-apis", "gui"]
+
+[dependencies]
+libc = "0.2"
+fltk = "=1.5.10"

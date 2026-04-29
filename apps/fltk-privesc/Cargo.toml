@@ -1,0 +1,9 @@
+[package]
+name = "fltk-privesc"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+xelevate = { path = "../../libs/xelevate" }
+xelevate-fltk = { path = "../../libs/xelevate-fltk" }
+privesc = "1.2"
+libc = "0.2"
